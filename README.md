@@ -27,6 +27,10 @@ An interactive, real-time generative art project developed in **TouchDesigner** 
 1. Clone this repository:
 ```bash
    git clone https://github.com/<YOUR_USERNAME>/interactive-blooming-flower.git
-2. Open Derivative TouchDesigner.
-3. Load the Flower-blooming.toe project file.
+```
+2. Open **Derivative TouchDesigner**.
+3. Load the `Flower-blooming.toe` project file.
 4. Allow webcam access, then open and close your hand in front of the camera to interact with the flower!
+
+
+
